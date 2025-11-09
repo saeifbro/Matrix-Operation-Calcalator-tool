@@ -14,17 +14,25 @@ It is a Python numpy matrix operation tool. where we can perform many operations
 🧠 Concepts Used:
 *np.random.randint() – to create random matrices
 
+
 *np.add(), np.subtract() – arithmetic operations
+
 
 *np.transpose() – matrix transpose
 
+
 *np.dot() – dot product
+
 
 *np.linalg.det(), np.linalg.inv() – determinant & inverse
 
+
 Libaris Used:
+
 *Numpy
+
 *Pandas
+
 *Random
 
 
