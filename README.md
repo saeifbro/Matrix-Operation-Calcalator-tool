@@ -12,6 +12,7 @@ It is a Python numpy matrix operation tool. where we can perform many operations
 
 
 🧠 Concepts Used:
+
 *np.random.randint() – to create random matrices
 
 
@@ -27,7 +28,7 @@ It is a Python numpy matrix operation tool. where we can perform many operations
 *np.linalg.det(), np.linalg.inv() – determinant & inverse
 
 
-Libaris Used:
+Libraries Used:
 
 *Numpy
 
